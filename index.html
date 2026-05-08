@@ -1,344 +1,848 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<title>Mandeep Singh — Senior Software Developer</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
 
 <style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500&display=swap');
-*{box-sizing:border-box;margin:0;padding:0;}
-.pf{font-family:'DM Sans',sans-serif;color:var(--color-text-primary);max-width:860px;margin:0 auto;padding:2.5rem 1.5rem 4rem;}
-.pf-nav{display:flex;justify-content:space-between;align-items:center;border-bottom:0.5px solid var(--color-border-tertiary);padding-bottom:1rem;margin-bottom:3rem;font-size:13px;}
-.pf-nav-links{display:flex;gap:1.5rem;}
-.pf-nav-links a{color:var(--color-text-secondary);text-decoration:none;cursor:pointer;transition:color 0.15s;}
-.pf-nav-links a:hover{color:var(--color-text-primary);}
-.pf-badge{display:inline-block;font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--color-text-info);background:var(--color-background-info);padding:4px 10px;border-radius:var(--border-radius-md);margin-bottom:1rem;font-weight:500;}
-.pf-hero{margin-bottom:3rem;}
-.pf-hero h1{font-family:'DM Serif Display',serif;font-size:clamp(2rem,5vw,3rem);font-weight:400;line-height:1.2;margin-bottom:1rem;}
-.pf-hero p{font-size:15px;line-height:1.75;color:var(--color-text-secondary);max-width:560px;font-weight:300;}
-.pf-divider{height:0.5px;background:var(--color-border-tertiary);margin:3rem 0;}
-.pf-section-label{font-size:11px;letter-spacing:0.12em;text-transform:uppercase;color:var(--color-text-tertiary);font-weight:500;margin-bottom:1.25rem;}
-.pf-section{margin-bottom:3rem;}
+:root{
+  --bg:#0b0f19;
+  --bg2:#121826;
+  --card:#151d2d;
+  --text:#f5f7fb;
+  --muted:#9ca7bb;
+  --border:rgba(255,255,255,0.08);
+  --accent:#7c9cff;
+  --accent2:#9b8cff;
+  --shadow:0 10px 30px rgba(0,0,0,0.35);
+  --radius:18px;
+}
 
-.pf-highlights{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-bottom:2rem;}
-.pf-hl-card{background:var(--color-background-secondary);border-radius:var(--border-radius-lg);padding:1.25rem;border:0.5px solid var(--color-border-tertiary);}
-.pf-hl-icon{font-size:20px;color:var(--color-text-info);margin-bottom:0.75rem;display:block;}
-.pf-hl-title{font-size:13px;font-weight:500;margin-bottom:0.4rem;line-height:1.4;}
-.pf-hl-sub{font-size:12px;color:var(--color-text-tertiary);line-height:1.5;}
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
 
-.pf-timeline{position:relative;padding-left:1.5rem;border-left:0.5px solid var(--color-border-tertiary);}
-.pf-timeline-item{margin-bottom:2rem;position:relative;}
-.pf-timeline-dot{width:8px;height:8px;border-radius:50%;background:var(--color-text-info);position:absolute;left:-1.9rem;top:5px;}
-.pf-timeline-date{font-size:11px;color:var(--color-text-tertiary);letter-spacing:0.06em;margin-bottom:4px;}
-.pf-timeline-title{font-size:14px;font-weight:500;margin-bottom:2px;}
-.pf-timeline-company{font-size:13px;color:var(--color-text-info);margin-bottom:6px;}
-.pf-timeline-desc{font-size:13px;color:var(--color-text-secondary);line-height:1.6;}
+html{
+  scroll-behavior:smooth;
+}
 
-.pf-features-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);overflow:hidden;background:var(--color-border-tertiary);}
-.pf-feature-card{background:var(--color-background-primary);padding:1.25rem 1.5rem;cursor:pointer;transition:background 0.15s;}
-.pf-feature-card:hover,.pf-feature-card.active{background:var(--color-background-secondary);}
-.pf-feature-icon{font-size:20px;color:var(--color-text-info);margin-bottom:0.75rem;display:block;}
-.pf-feature-title{font-size:14px;font-weight:500;margin-bottom:0.35rem;}
-.pf-feature-tag{font-size:11px;color:var(--color-text-tertiary);}
-.pf-detail{border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);padding:1.5rem;margin-top:1px;background:var(--color-background-primary);display:none;}
-.pf-detail.visible{display:block;}
-.pf-detail-title{font-family:'DM Serif Display',serif;font-size:1.2rem;font-weight:400;margin-bottom:0.5rem;}
-.pf-detail-desc{font-size:14px;line-height:1.75;color:var(--color-text-secondary);margin-bottom:1rem;}
-.pf-detail-bullets{list-style:none;display:flex;flex-direction:column;gap:6px;}
-.pf-detail-bullets li{font-size:13px;color:var(--color-text-secondary);padding-left:1rem;position:relative;line-height:1.6;}
-.pf-detail-bullets li::before{content:'—';position:absolute;left:0;color:var(--color-text-tertiary);}
+body{
+  background:
+    radial-gradient(circle at top left, rgba(124,156,255,0.15), transparent 30%),
+    radial-gradient(circle at top right, rgba(155,140,255,0.12), transparent 25%),
+    var(--bg);
+  color:var(--text);
+  font-family:'DM Sans',sans-serif;
+  line-height:1.6;
+}
 
-.pf-skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;}
-.pf-skill-group{background:var(--color-background-secondary);border-radius:var(--border-radius-md);padding:1rem;}
-.pf-skill-group-label{font-size:11px;text-transform:uppercase;letter-spacing:0.08em;color:var(--color-text-tertiary);font-weight:500;margin-bottom:8px;}
-.pf-skill-tags{display:flex;flex-wrap:wrap;gap:6px;}
-.pf-skill-tag{font-size:12px;color:var(--color-text-secondary);background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-md);padding:3px 8px;}
+a{
+  color:inherit;
+}
 
-.pf-contact-row{display:flex;flex-wrap:wrap;gap:12px;}
-.pf-contact-item{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--color-text-secondary);background:var(--color-background-secondary);padding:8px 14px;border-radius:var(--border-radius-md);border:0.5px solid var(--color-border-tertiary);text-decoration:none;transition:background 0.15s;cursor:pointer;}
-.pf-contact-item:hover{background:var(--color-background-primary);}
-.pf-contact-item i{font-size:16px;color:var(--color-text-info);}
+.pf{
+  width:min(1100px,92%);
+  margin:auto;
+}
 
-.pf-exp-header{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;flex-wrap:wrap;margin-bottom:0.4rem;}
-.pf-exp-title{font-weight:500;font-size:15px;}
-.pf-exp-date{font-size:12px;color:var(--color-text-tertiary);white-space:nowrap;}
-.pf-exp-company{font-size:13px;color:var(--color-text-info);margin-bottom:0.6rem;}
-.pf-exp-desc{font-size:13px;color:var(--color-text-secondary);line-height:1.65;margin-bottom:0.5rem;}
+/* NAV */
+
+.pf-nav{
+  position:sticky;
+  top:0;
+  z-index:100;
+  backdrop-filter:blur(12px);
+  background:rgba(11,15,25,0.7);
+  border-bottom:1px solid var(--border);
+}
+
+.pf-nav-inner{
+  width:min(1100px,92%);
+  margin:auto;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:1rem 0;
+}
+
+.pf-logo{
+  font-weight:700;
+  font-size:15px;
+  letter-spacing:0.02em;
+}
+
+.pf-nav-links{
+  display:flex;
+  gap:1.5rem;
+}
+
+.pf-nav-links a{
+  text-decoration:none;
+  color:var(--muted);
+  font-size:14px;
+  transition:.2s ease;
+  position:relative;
+}
+
+.pf-nav-links a:hover{
+  color:var(--text);
+}
+
+.pf-nav-links a::after{
+  content:'';
+  position:absolute;
+  left:0;
+  bottom:-6px;
+  width:0%;
+  height:2px;
+  background:var(--accent);
+  transition:.25s ease;
+}
+
+.pf-nav-links a:hover::after{
+  width:100%;
+}
+
+/* HERO */
+
+.pf-hero{
+  padding:6rem 0 4rem;
+  display:grid;
+  grid-template-columns:1.4fr .8fr;
+  gap:3rem;
+  align-items:center;
+}
+
+.pf-badge{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  background:rgba(124,156,255,0.12);
+  color:#c8d6ff;
+  border:1px solid rgba(124,156,255,0.2);
+  border-radius:999px;
+  padding:8px 14px;
+  font-size:12px;
+  margin-bottom:1.5rem;
+}
+
+.pf-hero h1{
+  font-family:'DM Serif Display',serif;
+  font-size:clamp(3rem,8vw,5rem);
+  line-height:1;
+  margin-bottom:1.25rem;
+}
+
+.pf-hero p{
+  color:var(--muted);
+  font-size:1.05rem;
+  max-width:640px;
+}
+
+.pf-hero-actions{
+  margin-top:2rem;
+  display:flex;
+  gap:1rem;
+  flex-wrap:wrap;
+}
+
+.pf-btn{
+  text-decoration:none;
+  border:none;
+  cursor:pointer;
+  padding:0.95rem 1.3rem;
+  border-radius:14px;
+  font-weight:600;
+  transition:.2s ease;
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+}
+
+.pf-btn-primary{
+  background:linear-gradient(135deg,var(--accent),var(--accent2));
+  color:white;
+  box-shadow:var(--shadow);
+}
+
+.pf-btn-primary:hover{
+  transform:translateY(-2px);
+}
+
+.pf-btn-secondary{
+  border:1px solid var(--border);
+  background:var(--bg2);
+  color:var(--text);
+}
+
+.pf-btn-secondary:hover{
+  background:var(--card);
+}
+
+/* HERO CARD */
+
+.pf-side-card{
+  background:linear-gradient(180deg,#171f31,#111827);
+  border:1px solid var(--border);
+  border-radius:24px;
+  padding:2rem;
+  box-shadow:var(--shadow);
+}
+
+.pf-side-card h3{
+  margin-bottom:1rem;
+  font-size:1rem;
+}
+
+.pf-stat{
+  padding:1rem 0;
+  border-bottom:1px solid var(--border);
+}
+
+.pf-stat:last-child{
+  border-bottom:none;
+}
+
+.pf-stat-num{
+  font-size:2rem;
+  font-weight:700;
+}
+
+.pf-stat-label{
+  color:var(--muted);
+  font-size:14px;
+}
+
+/* GENERAL */
+
+.pf-section{
+  padding:5rem 0;
+}
+
+.pf-section-title{
+  font-family:'DM Serif Display',serif;
+  font-size:2.3rem;
+  margin-bottom:1rem;
+}
+
+.pf-section-sub{
+  color:var(--muted);
+  margin-bottom:2rem;
+}
+
+.pf-grid{
+  display:grid;
+  gap:1.25rem;
+}
+
+/* HIGHLIGHTS */
+
+.pf-highlights{
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+}
+
+.pf-card{
+  background:rgba(255,255,255,0.03);
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  padding:1.5rem;
+  transition:.25s ease;
+}
+
+.pf-card:hover{
+  transform:translateY(-5px);
+  border-color:rgba(124,156,255,0.35);
+}
+
+.pf-card-icon{
+  width:52px;
+  height:52px;
+  border-radius:14px;
+  display:grid;
+  place-items:center;
+  background:rgba(124,156,255,0.12);
+  color:var(--accent);
+  font-size:1.5rem;
+  margin-bottom:1rem;
+}
+
+.pf-card h3{
+  margin-bottom:.7rem;
+  font-size:1rem;
+}
+
+.pf-card p{
+  color:var(--muted);
+  font-size:14px;
+}
+
+/* EXPERIENCE */
+
+.pf-exp{
+  display:grid;
+  gap:1.2rem;
+}
+
+.pf-exp-item{
+  border:1px solid var(--border);
+  background:rgba(255,255,255,0.025);
+  border-radius:20px;
+  padding:1.5rem;
+}
+
+.pf-exp-top{
+  display:flex;
+  justify-content:space-between;
+  gap:1rem;
+  margin-bottom:1rem;
+  flex-wrap:wrap;
+}
+
+.pf-exp-role{
+  font-size:1.1rem;
+  font-weight:700;
+}
+
+.pf-exp-company{
+  color:var(--accent);
+  margin-top:4px;
+}
+
+.pf-exp-date{
+  color:var(--muted);
+  font-size:14px;
+}
+
+.pf-exp-desc{
+  color:var(--muted);
+}
+
+/* FEATURE CARDS */
+
+.pf-feature-grid{
+  margin-top:2rem;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:1rem;
+}
+
+.pf-feature{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:18px;
+  padding:1.4rem;
+  cursor:pointer;
+  transition:.25s ease;
+}
+
+.pf-feature:hover{
+  transform:translateY(-4px);
+  border-color:rgba(124,156,255,0.35);
+}
+
+.pf-feature.active{
+  border-color:var(--accent);
+  background:#1a2437;
+}
+
+.pf-feature i{
+  font-size:1.6rem;
+  color:var(--accent);
+  margin-bottom:1rem;
+}
+
+.pf-feature h4{
+  margin-bottom:.4rem;
+}
+
+.pf-feature span{
+  color:var(--muted);
+  font-size:13px;
+}
+
+/* DETAIL */
+
+.pf-detail{
+  display:none;
+  margin-top:1rem;
+  background:#121a29;
+  border:1px solid var(--border);
+  border-radius:18px;
+  padding:1.5rem;
+}
+
+.pf-detail.active{
+  display:block;
+}
+
+.pf-detail h3{
+  margin-bottom:.8rem;
+}
+
+.pf-detail p{
+  color:var(--muted);
+}
+
+.pf-detail ul{
+  margin-top:1rem;
+  padding-left:1.2rem;
+}
+
+.pf-detail li{
+  margin-bottom:.7rem;
+  color:var(--muted);
+}
+
+/* SKILLS */
+
+.pf-skills{
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+}
+
+.pf-skill-box{
+  background:rgba(255,255,255,0.03);
+  border:1px solid var(--border);
+  border-radius:20px;
+  padding:1.5rem;
+}
+
+.pf-skill-box h4{
+  margin-bottom:1rem;
+}
+
+.pf-tags{
+  display:flex;
+  flex-wrap:wrap;
+  gap:.7rem;
+}
+
+.pf-tag{
+  background:rgba(124,156,255,0.1);
+  border:1px solid rgba(124,156,255,0.15);
+  color:#d6e1ff;
+  padding:.45rem .8rem;
+  border-radius:999px;
+  font-size:13px;
+}
+
+/* CONTACT */
+
+.pf-contact{
+  display:flex;
+  gap:1rem;
+  flex-wrap:wrap;
+}
+
+.pf-contact a{
+  text-decoration:none;
+  background:var(--card);
+  border:1px solid var(--border);
+  padding:1rem 1.2rem;
+  border-radius:16px;
+  display:flex;
+  align-items:center;
+  gap:10px;
+  transition:.2s ease;
+}
+
+.pf-contact a:hover{
+  transform:translateY(-3px);
+  border-color:rgba(124,156,255,0.35);
+}
+
+/* FOOTER */
+
+.pf-footer{
+  padding:3rem 0;
+  color:var(--muted);
+  text-align:center;
+  border-top:1px solid var(--border);
+  margin-top:4rem;
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+  .pf-hero{
+    grid-template-columns:1fr;
+  }
+
+  .pf-nav-links{
+    gap:1rem;
+  }
+}
+
+@media(max-width:640px){
+
+  .pf-nav-inner{
+    flex-direction:column;
+    gap:1rem;
+  }
+
+  .pf-nav-links{
+    flex-wrap:wrap;
+    justify-content:center;
+  }
+
+  .pf-hero{
+    padding-top:4rem;
+  }
+
+  .pf-hero h1{
+    font-size:3rem;
+  }
+}
 </style>
+</head>
+
+<body>
+
+<nav class="pf-nav">
+  <div class="pf-nav-inner">
+    <div class="pf-logo">Mandeep Singh</div>
+
+    <!-- FIXED CLICKABLE NAV -->
+    <div class="pf-nav-links">
+      <a href="#highlights">Highlights</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
 
 <div class="pf">
-  <h2 class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">Senior Software Developer portfolio — full stack, travel tech and enterprise platforms</h2>
 
-  <nav class="pf-nav">
-    <span style="font-weight:500;font-size:14px;">Your Name</span>
-    <div class="pf-nav-links">
-      <a onclick="scrollTo('highlights')">Highlights</a>
-      <a onclick="scrollTo('work')">Work</a>
-      <a onclick="scrollTo('skills')">Skills</a>
-      <a onclick="scrollTo('contact')">Contact</a>
-    </div>
-  </nav>
+  <!-- HERO -->
 
   <section class="pf-hero">
-    <span class="pf-badge">Open to opportunities</span>
-    <h1>Senior Software<br>Developer</h1>
-    <p>10+ years building enterprise-grade applications across travel tech, healthcare, financial services, and insurance. Full-stack ownership from architecture to production — Angular, .NET Core, Azure, AWS.</p>
+
+    <div>
+      <div class="pf-badge">
+        <i class="ti ti-circle-check"></i>
+        Open to opportunities
+      </div>
+
+      <h1>
+        Senior Software<br>
+        Developer
+      </h1>
+
+      <p>
+        11+ years building enterprise-grade applications across travel tech,
+        healthcare, financial services, and insurance platforms.
+        Full-stack ownership from architecture to production using Angular,
+        .NET Core, Azure, AWS, and modern cloud tooling.
+      </p>
+
+      <div class="pf-hero-actions">
+        <a class="pf-btn pf-btn-primary" href="#contact">
+          <i class="ti ti-send"></i>
+          Contact Me
+        </a>
+
+        <a class="pf-btn pf-btn-secondary"
+           href="https://github.com/yourusername"
+           target="_blank">
+          <i class="ti ti-brand-github"></i>
+          GitHub
+        </a>
+      </div>
+    </div>
+
+    <div class="pf-side-card">
+
+      <h3>Career Snapshot</h3>
+
+      <div class="pf-stat">
+        <div class="pf-stat-num">11+</div>
+        <div class="pf-stat-label">Years experience</div>
+      </div>
+
+      <div class="pf-stat">
+        <div class="pf-stat-num">7+</div>
+        <div class="pf-stat-label">Enterprise platforms</div>
+      </div>
+
+      <div class="pf-stat">
+        <div class="pf-stat-num">1,000+</div>
+        <div class="pf-stat-label">Travel agencies supported</div>
+      </div>
+
+    </div>
+
   </section>
 
-  <div class="pf-divider"></div>
+  <!-- HIGHLIGHTS -->
 
   <section class="pf-section" id="highlights">
-    <p class="pf-section-label">Career highlights</p>
-    <div class="pf-highlights">
-      <div class="pf-hl-card">
-        <i class="ti ti-world pf-hl-icon" aria-hidden="true"></i>
-        <p class="pf-hl-title">Scale & platform impact</p>
-        <p class="pf-hl-sub">7 production features on a B2B travel platform serving 1,000+ agencies and thousands of agents across North America</p>
+
+    <h2 class="pf-section-title">Highlights</h2>
+
+    <p class="pf-section-sub">
+      Enterprise-scale systems, integrations, analytics, and platform modernization.
+    </p>
+
+    <div class="pf-grid pf-highlights">
+
+      <div class="pf-card">
+        <div class="pf-card-icon">
+          <i class="ti ti-world"></i>
+        </div>
+
+        <h3>Scale & platform impact</h3>
+
+        <p>
+          Delivered production features on a B2B travel platform serving
+          1,000+ agencies across North America.
+        </p>
       </div>
-      <div class="pf-hl-card">
-        <i class="ti ti-plug-connected pf-hl-icon" aria-hidden="true"></i>
-        <p class="pf-hl-title">Integration & systems depth</p>
-        <p class="pf-hl-sub">Resolved critical integration failures across TramsCore, GDS APIs, and SOAP legacy systems — preventing financial reporting errors for agency clients</p>
+
+      <div class="pf-card">
+        <div class="pf-card-icon">
+          <i class="ti ti-plug-connected"></i>
+        </div>
+
+        <h3>Systems integration</h3>
+
+        <p>
+          Solved critical integration failures across TramsCore,
+          GDS APIs, and legacy SOAP systems.
+        </p>
       </div>
-      <div class="pf-hl-card">
-        <i class="ti ti-shield-check pf-hl-icon" aria-hidden="true"></i>
-        <p class="pf-hl-title">Compliance & regulated domains</p>
-        <p class="pf-hl-sub">Delivered production software under 3 regulatory frameworks — AODA, FIPPA, and ADA — across healthcare and insurance platforms in Canada and the USA</p>
+
+      <div class="pf-card">
+        <div class="pf-card-icon">
+          <i class="ti ti-shield-check"></i>
+        </div>
+
+        <h3>Compliance & accessibility</h3>
+
+        <p>
+          Delivered software aligned with ADA, AODA, and FIPPA
+          standards across healthcare and insurance domains.
+        </p>
       </div>
+
     </div>
+
   </section>
 
-  <div class="pf-divider"></div>
+  <!-- EXPERIENCE -->
 
-  <section class="pf-section" id="work">
-    <p class="pf-section-label">Experience</p>
+  <section class="pf-section" id="experience">
 
-    <div class="pf-exp-header">
-      <div>
-        <p class="pf-exp-title">Senior Software Developer</p>
-        <p class="pf-exp-company">TripArc — Agent Digital Experience (ADX)</p>
-      </div>
-      <span class="pf-exp-date">2023 – Present</span>
-    </div>
-    <p class="pf-exp-desc">Developing and owning core features across the full booking lifecycle for a B2B travel platform. Responsible for payment workflows, analytics instrumentation, profitability tooling, and a major Angular upgrade.</p>
+    <h2 class="pf-section-title">Experience</h2>
 
-    <p class="pf-section-label" style="margin-top:1.5rem;margin-bottom:1rem;">Feature work — click any card to expand</p>
-    <div class="pf-features-grid">
-      <div class="pf-feature-card" onclick="toggleFeature('insurance',this)">
-        <i class="ti ti-shield-check pf-feature-icon" aria-hidden="true"></i>
-        <p class="pf-feature-title">Insurance</p>
-        <p class="pf-feature-tag">Booking · Pricing</p>
-      </div>
-      <div class="pf-feature-card" onclick="toggleFeature('bundles',this)">
-        <i class="ti ti-package pf-feature-icon" aria-hidden="true"></i>
-        <p class="pf-feature-title">PlusBundles</p>
-        <p class="pf-feature-tag">Packaging · Markup</p>
-      </div>
-      <div class="pf-feature-card" onclick="toggleFeature('payable',this)">
-        <i class="ti ti-credit-card pf-feature-icon" aria-hidden="true"></i>
-        <p class="pf-feature-title">Make Payable</p>
-        <p class="pf-feature-tag">Payments · Invoicing</p>
-      </div>
-      <div class="pf-feature-card" onclick="toggleFeature('trams',this)">
-        <i class="ti ti-refresh pf-feature-icon" aria-hidden="true"></i>
-        <p class="pf-feature-title">TramsCore</p>
-        <p class="pf-feature-tag">Integration · Data Sync</p>
-      </div>
-      <div class="pf-feature-card" onclick="toggleFeature('mixpanel',this)">
-        <i class="ti ti-chart-dots pf-feature-icon" aria-hidden="true"></i>
-        <p class="pf-feature-title">Mixpanel</p>
-        <p class="pf-feature-tag">Analytics · Funnels</p>
-      </div>
-      <div class="pf-feature-card" onclick="toggleFeature('margin',this)">
-        <i class="ti ti-target pf-feature-icon" aria-hidden="true"></i>
-        <p class="pf-feature-title">Target Margin</p>
-        <p class="pf-feature-tag">Profitability · Pricing</p>
-      </div>
-      <div class="pf-feature-card" onclick="toggleFeature('angular',this)">
-        <i class="ti ti-brand-angular pf-feature-icon" aria-hidden="true"></i>
-        <p class="pf-feature-title">Angular v19 → v21</p>
-        <p class="pf-feature-tag">Upgrade · Modernization</p>
-      </div>
-    </div>
+    <div class="pf-exp">
 
-    <div class="pf-detail" id="detail-insurance">
-      <p class="pf-detail-title">Insurance integration</p>
-      <p class="pf-detail-desc">Integrated travel insurance workflows into ADX, enabling agents to quote, add, and manage insurance products as part of multi-service travel packages across 1,000+ agencies.</p>
-      <ul class="pf-detail-bullets">
-        <li>Built end-to-end insurance booking flow within the TravelServices architecture</li>
-        <li>Integrated third-party product availability APIs and ensured pricing accuracy across quote and booking states</li>
-        <li>Improved agent efficiency by embedding insurance options natively into the booking UI</li>
-      </ul>
-    </div>
-    <div class="pf-detail" id="detail-bundles">
-      <p class="pf-detail-title">PlusBundles</p>
-      <p class="pf-detail-desc">Built bundling functionality allowing agents to package flights, hotels, and activities into a single sellable offering with combined pricing.</p>
-      <ul class="pf-detail-bullets">
-        <li>Designed the pricing and state management model for up to 3 service types per bundle</li>
-        <li>Implemented markup logic and per-service commission calculations</li>
-        <li>Added validation rules preventing premature payment exposure on incomplete bundles</li>
-      </ul>
-    </div>
-    <div class="pf-detail" id="detail-payable">
-      <p class="pf-detail-title">Make Payable</p>
-      <p class="pf-detail-desc">Owned the payment lifecycle flow across 4 stages — booking, invoicing, payment processing, and client document generation.</p>
-      <ul class="pf-detail-bullets">
-        <li>Resolved long-standing inconsistencies between the internal booking view and the client payment portal</li>
-        <li>Ensured end-to-end financial data integrity from booking confirmation to collection</li>
-        <li>Reduced payment errors by validating required fields before enabling payable transitions</li>
-      </ul>
-    </div>
-    <div class="pf-detail" id="detail-trams">
-      <p class="pf-detail-title">TramsCore integration</p>
-      <p class="pf-detail-desc">Investigated and resolved critical integration failures between ADX and TramsCore, the industry-standard back-office accounting system.</p>
-      <ul class="pf-detail-bullets">
-        <li>Traced data sync breakdowns between the booking platform and accounting layer</li>
-        <li>Eliminated commission reconciliation discrepancies affecting financial reporting for multiple agency clients</li>
-        <li>Worked cross-functionally with finance and ops stakeholders to validate fixes</li>
-      </ul>
-    </div>
-    <div class="pf-detail" id="detail-mixpanel">
-      <p class="pf-detail-title">Mixpanel analytics</p>
-      <p class="pf-detail-desc">Instrumented analytics across 6+ core agent workflows, enabling the product team to make data-informed decisions.</p>
-      <ul class="pf-detail-bullets">
-        <li>Defined custom event taxonomies, funnel stages, and KPI dashboards with product managers</li>
-        <li>Surfaced booking conversion insights and feature adoption trends</li>
-        <li>Maintained consistent instrumentation across multiple feature releases</li>
-      </ul>
-    </div>
-    <div class="pf-detail" id="detail-margin">
-      <p class="pf-detail-title">Target Margin</p>
-      <p class="pf-detail-desc">Built a real-time profitability engine that allows agencies to enforce per-booking margin thresholds and reduce revenue leakage.</p>
-      <ul class="pf-detail-bullets">
-        <li>Implemented margin calculation engine factoring in commissions, markups, and service costs</li>
-        <li>Designed UI for setting per-booking and per-agency margin targets</li>
-        <li>Shifted agencies from reactive to proactive profitability management</li>
-      </ul>
-    </div>
-    <div class="pf-detail" id="detail-angular">
-      <p class="pf-detail-title">Angular v19 → v21 upgrade</p>
-      <p class="pf-detail-desc">Led the Angular upgrade across the entire ADX platform, modernizing a large-scale enterprise front-end codebase.</p>
-      <ul class="pf-detail-bullets">
-        <li>Migrated the full ADX front end from Angular v19 to v21</li>
-        <li>Improved build performance, maintainability, and alignment with current Angular best practices</li>
-        <li>Ensured zero regression across all core booking and payment workflows post-upgrade</li>
-      </ul>
-    </div>
+      <div class="pf-exp-item">
 
-    <div class="pf-divider"></div>
+        <div class="pf-exp-top">
+          <div>
+            <div class="pf-exp-role">Senior Software Developer</div>
+            <div class="pf-exp-company">TripArc — Agent Digital Experience</div>
+          </div>
 
-    <p class="pf-section-label">Previous roles</p>
-    <div class="pf-timeline">
+          <div class="pf-exp-date">
+            Mar 2022 — Present
+          </div>
+        </div>
 
-      <div class="pf-timeline-item">
-        <div class="pf-timeline-dot"></div>
-        <p class="pf-timeline-date">05/2022 – 08/2023</p>
-        <p class="pf-timeline-title">Consultant — Full Stack Developer</p>
-        <p class="pf-timeline-company">CGI  ·  Client: PSP Investments, Mississauga ON</p>
-        <p class="pf-timeline-desc">Built secure RESTful APIs with JWT + OAuth 2.0, rebuilt VMware vRA DevOps infrastructure platform, and delivered features on 2-week sprint cadence via Azure DevOps CI/CD.</p>
-      </div>
+        <p class="pf-exp-desc">
+          Building and owning features across the full booking lifecycle —
+          payments, analytics, pricing, integrations, and modernization initiatives.
+        </p>
 
-      <div class="pf-timeline-item">
-        <div class="pf-timeline-dot"></div>
-        <p class="pf-timeline-date">10/2020 – 05/2022</p>
-        <p class="pf-timeline-title">Software Developer</p>
-        <p class="pf-timeline-company">ClaimSecure Inc.  ·  Sudbury, ON</p>
-        <p class="pf-timeline-desc">Led Angular 8 + NgRx front-end modernization of a healthcare claims platform. Delivered AODA and FIPPA compliance, SQL performance tuning, and automated ServiceNow workflows.</p>
-      </div>
+        <!-- FEATURES -->
 
-      <div class="pf-timeline-item">
-        <div class="pf-timeline-dot"></div>
-        <p class="pf-timeline-date">04/2017 – 08/2019</p>
-        <p class="pf-timeline-title">Software Engineer</p>
-        <p class="pf-timeline-company">United Health Group  ·  Tampa, FL</p>
-        <p class="pf-timeline-desc">Full-stack development on a US insurance platform. ADA-compliant Angular 7 front end, Oracle DB optimization, L3 production support, and SSIS ETL automation.</p>
-      </div>
+        <div class="pf-feature-grid">
 
-      <div class="pf-timeline-item">
-        <div class="pf-timeline-dot"></div>
-        <p class="pf-timeline-date">07/2014 – 04/2017</p>
-        <p class="pf-timeline-title">Senior Systems Engineer</p>
-        <p class="pf-timeline-company">Infosys Limited  ·  Jaipur, India  ·  Clients: Medtronic & Starbucks</p>
-        <p class="pf-timeline-desc">Full-stack feature delivery using .NET MVC, Angular 5, SQL Server, and Jenkins CI/CD for two enterprise clients across medical device and retail domains.</p>
+          <div class="pf-feature" onclick="toggleFeature(this,'insurance')">
+            <i class="ti ti-shield-check"></i>
+            <h4>Insurance</h4>
+            <span>Booking · Pricing</span>
+          </div>
+
+          <div class="pf-feature" onclick="toggleFeature(this,'bundles')">
+            <i class="ti ti-package"></i>
+            <h4>PlusBundles</h4>
+            <span>Packaging · Markup</span>
+          </div>
+
+          <div class="pf-feature" onclick="toggleFeature(this,'payments')">
+            <i class="ti ti-credit-card"></i>
+            <h4>Make Payable</h4>
+            <span>Payments · Invoicing</span>
+          </div>
+
+        </div>
+
+        <!-- DETAIL -->
+
+        <div class="pf-detail" id="insurance">
+          <h3>Insurance integration</h3>
+
+          <p>
+            Integrated insurance workflows into ADX enabling agents
+            to quote, add, and manage insurance products within travel bookings.
+          </p>
+
+          <ul>
+            <li>Built end-to-end insurance booking flow</li>
+            <li>Integrated third-party availability APIs</li>
+            <li>Improved booking workflow efficiency</li>
+          </ul>
+        </div>
+
+        <div class="pf-detail" id="bundles">
+          <h3>PlusBundles</h3>
+
+          <p>
+            Developed package functionality combining flights,
+            hotels, and activities into unified sellable offerings.
+          </p>
+
+          <ul>
+            <li>Designed pricing & state management logic</li>
+            <li>Implemented commission calculations</li>
+            <li>Added bundle validation safeguards</li>
+          </ul>
+        </div>
+
+        <div class="pf-detail" id="payments">
+          <h3>Make Payable</h3>
+
+          <p>
+            Owned booking-to-payment workflows across invoicing,
+            processing, and financial reconciliation.
+          </p>
+
+          <ul>
+            <li>Resolved financial consistency issues</li>
+            <li>Reduced payment-related errors</li>
+            <li>Improved client-facing payment flows</li>
+          </ul>
+        </div>
+
       </div>
 
     </div>
+
   </section>
 
-  <div class="pf-divider"></div>
+  <!-- SKILLS -->
 
   <section class="pf-section" id="skills">
-    <p class="pf-section-label">Skills & technologies</p>
-    <div class="pf-skills-grid">
-      <div class="pf-skill-group">
-        <p class="pf-skill-group-label">Frontend</p>
-        <div class="pf-skill-tags">
-          <span class="pf-skill-tag">Angular 21</span>
-          <span class="pf-skill-tag">TypeScript</span>
-          <span class="pf-skill-tag">NgRx</span>
-          <span class="pf-skill-tag">HTML5/CSS</span>
-          <span class="pf-skill-tag">Bootstrap</span>
-          <span class="pf-skill-tag">Tailwind</span>
+
+    <h2 class="pf-section-title">Skills</h2>
+
+    <div class="pf-grid pf-skills">
+
+      <div class="pf-skill-box">
+        <h4>Frontend</h4>
+
+        <div class="pf-tags">
+          <span class="pf-tag">Angular</span>
+          <span class="pf-tag">TypeScript</span>
+          <span class="pf-tag">NgRx</span>
+          <span class="pf-tag">Tailwind</span>
+          <span class="pf-tag">Bootstrap</span>
         </div>
       </div>
-      <div class="pf-skill-group">
-        <p class="pf-skill-group-label">Backend</p>
-        <div class="pf-skill-tags">
-          <span class="pf-skill-tag">C# / .NET Core</span>
-          <span class="pf-skill-tag">ASP.NET</span>
-          <span class="pf-skill-tag">Node.js</span>
-          <span class="pf-skill-tag">REST / SOAP APIs</span>
-          <span class="pf-skill-tag">Microservices</span>
+
+      <div class="pf-skill-box">
+        <h4>Backend</h4>
+
+        <div class="pf-tags">
+          <span class="pf-tag">C#</span>
+          <span class="pf-tag">.NET Core</span>
+          <span class="pf-tag">Node.js</span>
+          <span class="pf-tag">REST APIs</span>
+          <span class="pf-tag">Microservices</span>
         </div>
       </div>
-      <div class="pf-skill-group">
-        <p class="pf-skill-group-label">Cloud & DevOps</p>
-        <div class="pf-skill-tags">
-          <span class="pf-skill-tag">Azure</span>
-          <span class="pf-skill-tag">AWS</span>
-          <span class="pf-skill-tag">Azure DevOps</span>
-          <span class="pf-skill-tag">Jenkins</span>
-          <span class="pf-skill-tag">Git</span>
+
+      <div class="pf-skill-box">
+        <h4>Cloud & DevOps</h4>
+
+        <div class="pf-tags">
+          <span class="pf-tag">Azure</span>
+          <span class="pf-tag">AWS</span>
+          <span class="pf-tag">Azure DevOps</span>
+          <span class="pf-tag">Jenkins</span>
+          <span class="pf-tag">Git</span>
         </div>
       </div>
-      <div class="pf-skill-group">
-        <p class="pf-skill-group-label">Data & Analytics</p>
-        <div class="pf-skill-tags">
-          <span class="pf-skill-tag">SQL Server</span>
-          <span class="pf-skill-tag">Oracle</span>
-          <span class="pf-skill-tag">Mixpanel</span>
-          <span class="pf-skill-tag">Power BI</span>
-          <span class="pf-skill-tag">Tableau</span>
-        </div>
-      </div>
+
     </div>
+
   </section>
 
-  <div class="pf-divider"></div>
+  <!-- CONTACT -->
 
   <section class="pf-section" id="contact">
-    <p class="pf-section-label">Contact</p>
-    <div class="pf-contact-row">
-      <a class="pf-contact-item" href="mailto:your@email.com">
-        <i class="ti ti-mail" aria-hidden="true"></i>your@email.com
+
+    <h2 class="pf-section-title">Contact</h2>
+
+    <div class="pf-contact">
+
+      <a href="mailto:your@email.com">
+        <i class="ti ti-mail"></i>
+        your@email.com
       </a>
-      <a class="pf-contact-item" href="https://linkedin.com/in/yourprofile" target="_blank">
-        <i class="ti ti-brand-linkedin" aria-hidden="true"></i>LinkedIn
+
+      <a href="https://linkedin.com/in/yourprofile" target="_blank">
+        <i class="ti ti-brand-linkedin"></i>
+        LinkedIn
       </a>
-      <a class="pf-contact-item" href="https://github.com/yourusername" target="_blank">
-        <i class="ti ti-brand-github" aria-hidden="true"></i>GitHub
+
+      <a href="https://github.com/yourusername" target="_blank">
+        <i class="ti ti-brand-github"></i>
+        GitHub
       </a>
-      <a class="pf-contact-item" href="https://yourportfolio.com" target="_blank">
-        <i class="ti ti-world" aria-hidden="true"></i>yourportfolio.com
-      </a>
+
     </div>
+
   </section>
+
+  <footer class="pf-footer">
+    © 2026 Mandeep Singh — Senior Software Developer
+  </footer>
+
 </div>
 
 <script>
-function scrollTo(id){const el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'smooth'});}
-function toggleFeature(id,card){
-  const allPanels=document.querySelectorAll('.pf-detail');
-  const allCards=document.querySelectorAll('.pf-feature-card');
-  const panel=document.getElementById('detail-'+id);
-  const isOpen=panel.classList.contains('visible');
-  allPanels.forEach(p=>p.classList.remove('visible'));
-  allCards.forEach(c=>c.classList.remove('active'));
-  if(!isOpen){panel.classList.add('visible');card.classList.add('active');}
+function toggleFeature(card, id){
+
+  const allCards = document.querySelectorAll('.pf-feature');
+  const allDetails = document.querySelectorAll('.pf-detail');
+
+  const target = document.getElementById(id);
+
+  const isActive = target.classList.contains('active');
+
+  allCards.forEach(c => c.classList.remove('active'));
+  allDetails.forEach(d => d.classList.remove('active'));
+
+  if(!isActive){
+    card.classList.add('active');
+    target.classList.add('active');
+  }
 }
 </script>
+
+</body>
+</html>
