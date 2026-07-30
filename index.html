@@ -13,6 +13,9 @@
 
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
 
+<script data-goatcounter="https://mandeepjandoria.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+
 <style>
 :root{
   --bg:#ffffff;
@@ -577,17 +580,19 @@ body{
     </h1>
 
     <p>
-      11+ years building enterprise-grade platforms across travel tech,
-      healthcare, insurance, and financial systems. Specialized in Angular,
-      .NET Core, cloud infrastructure, payment workflows, integrations,
-      and large-scale modernization initiatives.
+      11+ years designing and delivering enterprise-grade platforms across travel tech,
+      healthcare, insurance, and financial systems. Specialized in Angular, React,
+      Node.js, C#, and .NET Core, with deep experience in Azure cloud infrastructure,
+      CI/CD automation, payment workflows, third-party integrations, and AI-powered
+      features including Retrieval-Augmented Generation (RAG).
     </p>
 
     <div class="pf-focus">
-      <span>Angular Architecture</span>
+      <span>Angular & React</span>
+      <span>Node.js</span>
       <span>.NET Core APIs</span>
       <span>Azure & AWS</span>
-      <span>Machine Learning</span>
+      <span>AI & LLM Integration</span>
       <span>Data Analytics</span>
       <span>Enterprise Platforms</span>
       <span>Travel Tech</span>
@@ -633,7 +638,18 @@ body{
 
         <p>
           Built and stabilized integrations across REST, SOAP,
-          TramsCore, payment systems, and third-party APIs.
+          TramsCore, GDS, payment systems, and third-party APIs.
+        </p>
+      </div>
+
+      <div class="pf-card">
+        <i class="ti ti-sparkles"></i>
+
+        <h3>AI-powered features</h3>
+
+        <p>
+          Built a Retrieval-Augmented Generation (RAG) chatbot using the OpenAI API,
+          Node.js, and TypeScript for semantic document search and AI-assisted Q&A.
         </p>
       </div>
 
@@ -681,10 +697,11 @@ body{
       </div>
 
       <p class="pf-exp-desc">
-        Architecting and delivering enterprise booking workflows,
-        integrations, pricing systems, analytics instrumentation,
-        and payment lifecycle capabilities across a large-scale
-        B2B travel platform serving 1,000+ agencies.
+        Architecting and delivering enterprise booking workflows, integrations,
+        pricing systems, analytics instrumentation, AI-assisted tooling, and
+        payment lifecycle capabilities across a large-scale B2B travel platform
+        serving 1,000+ agencies — while leading Angular modernization efforts
+        and mentoring intermediate and junior developers on the team.
       </p>
 
       <!-- FEATURES -->
@@ -713,6 +730,18 @@ body{
           <i class="ti ti-chart-dots"></i>
           <h4>Mixpanel Analytics</h4>
           <p>Funnels · KPI Tracking</p>
+        </div>
+
+        <div class="pf-feature" onclick="toggleFeature('ai',this)">
+          <i class="ti ti-sparkles"></i>
+          <h4>RAG Chatbot</h4>
+          <p>OpenAI API · Node.js</p>
+        </div>
+
+        <div class="pf-feature" onclick="toggleFeature('margin',this)">
+          <i class="ti ti-report-money"></i>
+          <h4>Target Margin</h4>
+          <p>Profitability Engine</p>
         </div>
 
       </div>
@@ -762,6 +791,7 @@ body{
           <li>Resolved financial consistency issues</li>
           <li>Improved booking/payment integrity</li>
           <li>Stabilized accounting workflows</li>
+          <li>Built supporting Node.js services for internal automation and REST API integrations</li>
         </ul>
       </div>
 
@@ -769,14 +799,46 @@ body{
         <h3>Mixpanel Instrumentation</h3>
 
         <p>
-          Drove analytics instrumentation across critical booking workflows,
-          enabling product teams to track adoption and conversion behavior.
+          Drove analytics instrumentation across 6+ core agent workflows within
+          2-week sprint cycles, enabling product teams to track adoption and
+          conversion behavior.
         </p>
 
         <ul>
-          <li>Defined KPI dashboards and funnels</li>
+          <li>Defined event taxonomies, funnels, and KPI dashboards</li>
           <li>Collaborated with product leadership</li>
           <li>Enabled data-informed feature decisions</li>
+        </ul>
+      </div>
+
+      <div class="pf-detail" id="detail-ai">
+        <h3>RAG Chatbot</h3>
+
+        <p>
+          Built a Retrieval-Augmented Generation (RAG) chatbot using the OpenAI API,
+          Node.js, and TypeScript to enable semantic document search and
+          AI-assisted question answering.
+        </p>
+
+        <ul>
+          <li>Designed session and context management for AI-assisted workflows</li>
+          <li>Maintained conversational state and retrieved context for consistent responses</li>
+          <li>Delivered context-aware answers across internal documentation</li>
+        </ul>
+      </div>
+
+      <div class="pf-detail" id="detail-margin">
+        <h3>Target Margin</h3>
+
+        <p>
+          Built a real-time profitability engine factoring commissions, costs,
+          and markups to enforce per-booking margin thresholds.
+        </p>
+
+        <ul>
+          <li>Enforced margin thresholds at the point of booking</li>
+          <li>Improved visibility into per-booking profitability</li>
+          <li>Reduced manual margin-checking overhead for agents</li>
         </ul>
       </div>
 
@@ -800,9 +862,10 @@ body{
           </div>
 
           <div class="pf-time-desc">
-            Built secure APIs, rebuilt VMware vRA infrastructure tooling,
-            established engineering quality practices, and delivered
-            backend systems for financial data workflows.
+            Built secure APIs with dual-layer JWT + OAuth 2.0 authentication, rebuilt
+            VMware vRA infrastructure tooling, established engineering quality practices,
+            and delivered backend systems for financial data workflows with a zero
+            missed release record.
           </div>
         </div>
 
@@ -822,9 +885,10 @@ body{
           </div>
 
           <div class="pf-time-desc">
-            Led Angular modernization, optimized SQL performance,
-            automated ServiceNow workflows, and delivered healthcare
-            compliance initiatives.
+            Led Angular and NgRx modernization of a healthcare claims platform, built
+            content-managed pages with Umbraco CMS and SharePoint, modernized legacy
+            SOAP integrations, optimized SQL performance, automated ServiceNow
+            workflows, and delivered AODA/FIPPA compliance initiatives.
           </div>
         </div>
 
@@ -951,6 +1015,7 @@ body{
 
         <div class="pf-tags">
           <span class="pf-tag">Angular</span>
+          <span class="pf-tag">React</span>
           <span class="pf-tag">TypeScript</span>
           <span class="pf-tag">NgRx</span>
           <span class="pf-tag">Tailwind</span>
@@ -966,6 +1031,7 @@ body{
         <h4>Backend</h4>
 
         <div class="pf-tags">
+          <span class="pf-tag">Node.js</span>
           <span class="pf-tag">C#</span>
           <span class="pf-tag">.NET Core</span>
           <span class="pf-tag">REST APIs</span>
@@ -983,8 +1049,36 @@ body{
           <span class="pf-tag">Azure</span>
           <span class="pf-tag">AWS</span>
           <span class="pf-tag">Azure DevOps</span>
+          <span class="pf-tag">Azure Key Vault</span>
           <span class="pf-tag">Jenkins</span>
           <span class="pf-tag">Git</span>
+        </div>
+
+      </div>
+
+      <div class="pf-skill">
+
+        <h4>Databases</h4>
+
+        <div class="pf-tags">
+          <span class="pf-tag">SQL Server</span>
+          <span class="pf-tag">Oracle</span>
+          <span class="pf-tag">MySQL</span>
+          <span class="pf-tag">MongoDB</span>
+          <span class="pf-tag">DynamoDB</span>
+        </div>
+
+      </div>
+
+      <div class="pf-skill">
+
+        <h4>AI & Automation</h4>
+
+        <div class="pf-tags">
+          <span class="pf-tag">OpenAI API</span>
+          <span class="pf-tag">RAG</span>
+          <span class="pf-tag">Prompt Engineering</span>
+          <span class="pf-tag">LLM Integration</span>
         </div>
 
       </div>
@@ -1003,6 +1097,35 @@ body{
 
       </div>
 
+      <div class="pf-skill">
+
+        <h4>Platforms & CMS</h4>
+
+        <div class="pf-tags">
+          <span class="pf-tag">ServiceNow</span>
+          <span class="pf-tag">Salesforce</span>
+          <span class="pf-tag">SharePoint</span>
+          <span class="pf-tag">Umbraco CMS</span>
+        </div>
+
+      </div>
+
+      <div class="pf-skill">
+
+        <h4>Testing & Analytics</h4>
+
+        <div class="pf-tags">
+          <span class="pf-tag">Mixpanel</span>
+          <span class="pf-tag">Power BI</span>
+          <span class="pf-tag">SSIS</span>
+          <span class="pf-tag">JUnit</span>
+          <span class="pf-tag">MSTest</span>
+          <span class="pf-tag">Postman</span>
+          <span class="pf-tag">TDD</span>
+        </div>
+
+      </div>
+
     </div>
 
   </section>
@@ -1017,7 +1140,7 @@ body{
 
     <div class="pf-contact">
 
-      <a href="mailto:your@email.com">
+      <a href="mailto:deepjandoria@gmail.com">
         <i class="ti ti-mail"></i>
         deepjandoria@gmail.com
       </a>
